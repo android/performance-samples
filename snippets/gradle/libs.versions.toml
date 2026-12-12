@@ -14,13 +14,13 @@
 
 [versions]
 activity = "1.13.0"
-agp = "9.5.2"
+agp = "9.5.3"
 benchmark = "1.5.0"
 compileSdk = "37"
 compileSdkMinor = "2"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 junit = "1.3.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 lifecycle = "2.11.1"
 minSdk = "24"
 targetSdk = "37"
