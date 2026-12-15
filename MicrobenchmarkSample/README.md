@@ -14,7 +14,7 @@ It includes multiple simple benchmark samples:
 
 * [SortingBenchmarks](microbenchmark/src/androidTest/java/com/example/benchmark/SortingBenchmarks.kt)
   measures different sorting algorithms, showing how to work with random data
-  and `runWithTimingDisabled` sections.
+  and `runWithMeasurementDisabled` sections.
 
 As well as one more complex UI benchmark:
 

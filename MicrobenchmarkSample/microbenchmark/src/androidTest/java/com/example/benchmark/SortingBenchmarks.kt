@@ -32,8 +32,8 @@ class SortingBenchmarks {
         var listToSort = intArrayOf()
         // [END_EXCLUDE]
         benchmarkRule.measureRepeated {
-            // copy the array with timing disabled to measure only the algorithm itself
-            listToSort = runWithTimingDisabled { unsorted.copyOf() }
+            // copy the array with measurement disabled to measure only the algorithm itself
+            listToSort = runWithMeasurementDisabled { unsorted.copyOf() }
 
             // sort the array in place and measure how long it takes
             SortingAlgorithms.quickSort(listToSort)
@@ -50,8 +50,8 @@ class SortingBenchmarks {
         var listToSort = intArrayOf()
 
         benchmarkRule.measureRepeated {
-            // copy the array with timing disabled to measure only the algorithm itself
-            listToSort = runWithTimingDisabled { unsorted.copyOf() }
+            // copy the array with measurement disabled to measure only the algorithm itself
+            listToSort = runWithMeasurementDisabled { unsorted.copyOf() }
 
             // sort the array in place and measure how long it takes
             SortingAlgorithms.bubbleSort(listToSort)

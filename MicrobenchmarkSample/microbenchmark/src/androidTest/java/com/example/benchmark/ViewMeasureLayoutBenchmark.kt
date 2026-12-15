@@ -64,7 +64,7 @@ class ViewMeasureLayoutBenchmark {
 
         benchmarkRule.measureRepeated {
             // Not to use the view cache in the View class, we inflate it every time
-            val container = runWithTimingDisabled { inflater.inflate(layoutRes, null) }
+            val container = runWithMeasurementDisabled { inflater.inflate(layoutRes, null) }
 
             val widthMeasureSpec = MeasureSpec.makeMeasureSpec(1080, mode)
             val heightMeasureSpec = MeasureSpec.makeMeasureSpec(1920, mode)
