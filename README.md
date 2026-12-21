@@ -11,12 +11,12 @@ This sample shows how to use the Macrobenchmark library for testing application 
 performance cases, such as scrolling a `RecyclerView` or `LazyColumn` to measure jank.
 
 **Baseline Profiles** can be generated with the Macrobenchmark library. This sample contains
-[code to generate a baseline profile](MacrobenchmarkSample/macrobenchmark/src/main/java/com/example/macrobenchmark/baselineprofile/).
+[code to generate a baseline profile](MacrobenchmarkSample/macrobenchmark/src/main/kotlin/com/example/macrobenchmark/baselineprofile/).
 
 The sample also includes a [GitHub workflow](.github/workflows/firebase_test_lab.yml) to run
 Macrobenchmarks on Firebase Test Lab. For more information refer to the [README.md](MacrobenchmarkSample/ftl/README.md).
 
-The Macrobenchmark sample also demonstrates using [Jetpack Compose with Macrobenchmark](MacrobenchmarkSample/macrobenchmark/src/main/java/com/example/macrobenchmark/frames/FrameTimingBenchmark.kt#L72).
+The Macrobenchmark sample also demonstrates using [Jetpack Compose with Macrobenchmark](MacrobenchmarkSample/macrobenchmark/src/main/kotlin/com/example/macrobenchmark/benchmark/frames/FrameTimingBenchmark.kt#L74).
 
 ## [Microbenchmark sample](MicrobenchmarkSample)
 

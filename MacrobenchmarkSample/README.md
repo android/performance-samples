@@ -9,15 +9,10 @@ See the [Macrobenchmark guide](https://developer.android.com/studio/profile/macr
 The sample project includes a variety of benchmarks to help getting started with the API.
 
 Learn about Baseline Profile generation with classes in the
-[baselineprofile](macrobenchmark/src/main/java/com/example/macrobenchmark/baselineprofile) folder.
+[baselineprofile](macrobenchmark/src/main/kotlin/com/example/macrobenchmark/baselineprofile) folder.
 
-You can also explore [startup](macrobenchmark/src/main/java/com/example/macrobenchmark/startup) and
-[frame timing](macrobenchmark/src/main/java/com/example/macrobenchmark/frames) metrics.
-
-Further, the [baseBenchmarks](baseBenchmarks) library offers a drop in benchmarks, which can be
-used in production apps to get started with macrobenchmarking.
-You can copy & paste the library, then adjust the [package name](baseBenchmarks/src/main/java/com/example/benchmark/macro/base/util/Utils.kt)
-to match the app under test and see results quickly.
+You can also explore [startup](macrobenchmark/src/main/kotlin/com/example/macrobenchmark/benchmark/startup) and
+[frame timing](macrobenchmark/src/main/kotlin/com/example/macrobenchmark/benchmark/frames) metrics.
 
 ### Baseline Profiles
 
